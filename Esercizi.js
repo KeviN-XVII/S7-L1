@@ -55,9 +55,23 @@ formPet.addEventListener("submit", function (event) {
   pets.push(newPet);
 
   //   aggiungo i pets nella lista
-  const liPets = document.createElement("li");
-  liPets.textContent = `Nome: ${newPet.petName}, Proprietario: ${newPet.ownerName}, Specie: ${newPet.species}, Razza: ${newPet.breed}`;
-  petsList.appendChild(liPets);
+  const li = document.createElement("li");
+  li.innerHTML = `
+  <p> <span class="text-primary fw-bold fs-5">Nome:</span> ${newPet.petName}</p>
+  <p><span class="text-primary fw-bold fs-5">Proprietario:</span> ${newPet.ownerName}</p>
+  <p><span class="text-primary fw-bold fs-5">Specie:</span> ${newPet.species}</p>
+  <p><span class="text-primary fw-bold fs-5">Razza:</span> ${newPet.breed}</p>
+   <hr class="border border-primary border-3 opacity-75 mt-3" />
+`;
+  petList.appendChild(li);
 
   // verifico se il proprietario è lo stesso
+  const compareOwner = pets.filter(
+    (p) => p !== newPet && p.compareOwner(newPet)
+  );
+  if (compareOwner.length > 0) {
+    alert(`è presente nella lista un altro animale di ${newPet.ownerName}`);
+  }
+  // reset form
+  formPet.reset();
 });
