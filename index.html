@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Esercizi S7-L1</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <main>
+      <h1>Esercizi S7-L1</h1>
+
+      <div id="esercizio-pet">
+        <h2>Il tuo animale domestico</h2>
+        <p>
+          Inserisci le informazioni che riguardano il tuo animale domestico:
+        </p>
+        <form id="form-pet" class="mx-5">
+          <div class="mb-3">
+            <label for="pet-name" class="form-label">Nome:</label>
+            <input type="text" class="form-control" id="pet-name" />
+          </div>
+          <div class="mb-3">
+            <label for="owner-name" class="form-label"
+              >Nome del proprietario:</label
+            >
+            <input type="text" class="form-control" id="owner-name" />
+          </div>
+          <div class="mb-3">
+            <label for="species-pet" class="form-label"
+              >Che tipo di animale è?</label
+            >
+            <input type="text" class="form-control" id="species-pet" />
+          </div>
+          <div class="mb-3">
+            <label for="breed-pet" class="form-label">Razza:</label>
+            <input type="text" class="form-control" id="breed-pet" />
+          </div>
+          <button type="submit" class="btn btn-primary">Invia</button>
+        </form>
+
+        <h2>Animali domestici registrati:</h2>
+        <ul id="pet-list" class="list-group">
+          <!-- Gli animali domestici verranno aggiunti qui -->
+        </ul>
+      </div>
+    </main>
+    <script src="./Esercizi.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
